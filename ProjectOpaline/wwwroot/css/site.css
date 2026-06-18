@@ -1,0 +1,255 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 60px;
+    margin: 0px;
+    padding: 0px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+#nav {
+    display: flex;
+    color: white;
+}
+
+header {
+    border-bottom: 1px solid #dd93f2;
+}
+
+#logo {
+    width: 200px;
+    margin-left: 25px
+}
+
+#formPesquisa {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0px;
+    background-color: #f5d0ff;
+    border-radius: 15px;
+    width: 68.5%;
+    margin-left: 25px;
+}
+
+#inPesquisa {
+    background-color: #f5d0ff;
+    justify-content: center;
+    border: 0px;
+    width: 100%;
+    border-radius: 15px;
+    padding: 10px 10px 10px 15px;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+#inPesquisa:focus {
+    outline: none;
+}
+
+#btnPesquisar {
+    background-color: #f5d0ff;
+    border: 0px;
+    border-radius: 15px;
+    color: #9a53af;
+    font-size: 30px;
+    margin-right: 2px;
+}
+
+.icons-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 38px;
+    margin: 30px 0px;
+    margin-left: 13px;
+}
+
+.i-register {
+    margin-right: 10px;
+}
+
+.fa-user {
+    margin-right: 10px;
+}
+
+.fa-basket-shopping {
+    margin-right: 10px;
+}
+
+nav {
+    display: flex;
+    width: 100%;
+    font-size: 18px;
+    background-color: #cb6ce6;
+    padding: 5px 0px;
+    justify-content: space-around;
+    color: white;
+}
+
+.txt-white {
+    color: white;
+}
+
+    nav a {
+        color: white;
+        text-decoration: none;
+    }
+
+        nav a:hover {
+            transition: 0.25s;
+            color: #edcbf1;
+        }
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 15px;
+    width: 100%;
+    background-color: #cb6ce6;
+    padding-top: 20px;
+}
+
+    footer h1 {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+.txt-box-l {
+    font-size: 18px;
+    margin: 5px 0px;
+    padding: 5px;
+    width: 175px;
+}
+
+.w192 {
+    width: 192px;
+}
+
+#pagamentos img {
+    width: 50px;
+    border-radius: 5px;
+}
+
+#pagamentos i {
+    font-size: 35px;
+}
+
+#box-l {
+    margin-right: 50px;
+}
+
+#box-r {
+    margin-left: 50px;
+}
+
+#voltar-topo {
+    margin-top: 25px;
+    width: 174px;
+    padding: 5px;
+}
+
+.txt-box-l a {
+    color: white;
+    text-decoration: none;
+    font-weight: lighter;
+}
+
+.txt-box-r a {
+    color: white;
+    text-decoration: none;
+    font-weight: lighter;
+}
+
+#voltar-topo a {
+    color: white;
+    text-decoration: none;
+    font-weight: lighter;
+}
+
+#voltar-topo:hover {
+    transition: 0.3s;
+    background-color: #9a53af;
+    border-radius: 10px;
+}
+
+.txt-box-l:hover {
+    transition: 0.3s;
+    background-color: #9a53af;
+    border-radius: 10px;
+}
+
+.container2 {
+    margin-top: 75px;
+    margin-bottom: 250px;
+}
+
+.container3 {
+    margin-top: 75px;
+    margin-bottom: 250px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    align-self: center;
+    margin-bottom: 250px;
+}
+
+.btn-purple {
+    background-color: #cb6ce6;
+}
+
+.btn-purple:hover {
+    transition:0.5s;
+    background-color: #9a53af;
+}
+
+.h350 {
+    height: 200px;
+    width: 100px;
+    margin: 10px;
+}
+
+.a-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+    border-radius: 0px;
+}
+
+.btn-p {
+    border-radius: 0px;
+}

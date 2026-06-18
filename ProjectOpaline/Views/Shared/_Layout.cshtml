@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Opaline - Home</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ProjectOpaline.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header style="background-color: #cb6ce6;">
+        <div id="nav">
+            <a asp-controller="Home"><img src="~/img/opaline-logo1.png" id="logo" alt="Alternate Text" /></a>
+            <form id="formPesquisa" name="formPesquisa">
+                <input type="text" id="inPesquisa" name="inPesquisa" placeholder="Digite aqui o que está procurando..." />
+                <button id="btnPesquisar" type="submit"> <i class="fa-solid fa-magnifying-glass"></i> </button>
+            </form>
+            <div class="icons-header">
+                <a class="nav-link text-dark" asp-area="Identity" asp-page="/Account/Login"><i class="fa-solid fa-user txt-white" style="font-size: 32px;"></i></a>
+                <a class="nav-link text-dark" asp-area="Identity" asp-page="/Account/Register"><i class="fa-solid fa-person-circle-plus i-register txt-white" style="font-size: 32px;"></i></i></a>
+                <a class="nav-link text-white"><i class="fa-solid fa-basket-shopping"></i></a>
+                <a class="nav-link text-white"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </header>
+    <nav style="margin-bottom: 0px;">
+        <a class="text-white nav-link" href="perfumes.html">Perfumaria</a>
+        <a class="text-white nav-link" href="bodySplashes.html">Body splashes</a>
+        <a class="text-white nav-link" href="skinCare.html">Skin care</a>
+        <a class="text-white nav-link" href="make.html">Maquiagem</a>
+        <a class="text-white nav-link" href="bathEbody.html">Bath & body</a>
+        <a class="text-white nav-link" href="kits.html">Kits</a>
+        <a class="text-white nav-link" href="sobre.html">Sobre nós</a>
+        <a class="text-white nav-link" href="revendedor.html">Começe a revender</a>
+    </nav>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted" style="margin-top: 100px">
+        <div id="box-l">
+            <div id="departamentos">
+                <h1>Departamentos</h1>
+                <div class="txt-box-l w192">
+                    <a class="nav-link text-white" href="#PoliticaDePrivacidade">Política de privacidade</a>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+                <div class="txt-box-l">
+                    <a class="nav-link text-white" href="#Trocas">Trocas e devoluções</a>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+            </div>
+            <div id="pagamentos">
+                <h1>Métodos de pagamento</h1>
+                <i class="fa-brands fa-cc-paypal"></i>
+                <i class="fa-brands fa-cc-apple-pay"></i>
+                <i class="fa-brands fa-cc-amazon-pay"></i>
+            </div>
+        </div>
+        <div id="box-r">
+            <div id="contato">
+                <h1>Entre em contato</h1>
+                <div class="txt-box-r">
+                    <a>+55 014 99769-0945</a>
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="txt-box-r">
+                    <a>suporte.opaline@gmail.com</a>
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+            </div>
+            <div id="voltar-topo">
+                <a href="">Voltar para o topo</a>
+                <i class="fa-solid fa-arrow-up"></i>
+            </div>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
